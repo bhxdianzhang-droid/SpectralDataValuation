@@ -1,0 +1,254 @@
+{
+  "dataset_key": "alpaca",
+  "source_dataset": "tatsu-lab/alpaca",
+  "source_config": "default",
+  "source_split": "train",
+  "source_url": "https://huggingface.co/datasets/tatsu-lab/alpaca",
+  "license": "CC-BY-NC-4.0",
+  "domain": "instruction",
+  "total_source_rows": 52002,
+  "sampled_rows": 20,
+  "sampling_seed": 42,
+  "items": [
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 456,
+      "record": {
+        "instruction": "Brainstorm creative ideas for designing a conference room.",
+        "input": "",
+        "output": "Creative ideas for designing a conference room include incorporating flexible components, such as moveable walls and furniture, to make areas adjustable for different purposes. Using colors to create visual interest and subtly differentiate areas can also be helpful. Incorporating natural elements such as plants or art installations can create a more inviting and inspiring space, while providing adequate ventilation and natural light can help concentration and improve the conference room experience.",
+        "text": "Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nBrainstorm creative ideas for designing a conference room.\n\n### Response:\nCreative ideas for designing a conference room include incorporating flexible components, such as moveable walls and furniture, to make areas adjustable for different purposes. Using colors to create visual interest and subtly differentiate areas can also be helpful. Incorporating natural elements such as plants or art installations can create a more inviting and inspiring space, while providing adequate ventilation and natural light can help concentration and improve the conference room experience."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 2702,
+      "record": {
+        "instruction": "Generate a creative metaphor for describing a sunset.",
+        "input": "",
+        "output": "The sun was a flaming fireball slowly sinking behind the horizon, painting the sky with its smoldering embers.",
+        "text": "Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nGenerate a creative metaphor for describing a sunset.\n\n### Response:\nThe sun was a flaming fireball slowly sinking behind the horizon, painting the sky with its smoldering embers."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 6326,
+      "record": {
+        "instruction": "Describe the weather in the following city: Lagos, Nigeria",
+        "input": "",
+        "output": "The weather in Lagos, Nigeria is usually hot, humid, and rainy. It is typically warm year round, with temperatures ranging from the high 70s to the mid-80s (Fahrenheit). The rainy season begins in April and ends in October. During this time, temperatures will be slightly cooler and there could be significant rainfall on some days. From November to March, the climate is much drier, but temperatures will remain warm.",
+        "text": "Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nDescribe the weather in the following city: Lagos, Nigeria\n\n### Response:\nThe weather in Lagos, Nigeria is usually hot, humid, and rainy. It is typically warm year round, with temperatures ranging from the high 70s to the mid-80s (Fahrenheit). The rainy season begins in April and ends in October. During this time, temperatures will be slightly cooler and there could be significant rainfall on some days. From November to March, the climate is much drier, but temperatures will remain warm."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 8803,
+      "record": {
+        "instruction": "Change the following statement to an interrogative sentence.",
+        "input": "She is visiting us next week.",
+        "output": "Is she visiting us next week?",
+        "text": "Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.\n\n### Instruction:\nChange the following statement to an interrogative sentence.\n\n### Input:\nShe is visiting us next week.\n\n### Response:\nIs she visiting us next week?"
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 11314,
+      "record": {
+        "instruction": "Come up with the input for the following task: \"Rearrange the given sentence to make it more concise.\"",
+        "input": "The world's highest peak is Mount Everest, which has an elevation of 8,848 meters above sea level.",
+        "output": "Mount Everest, the world's highest peak with an elevation of 8,848 meters above sea level.",
+        "text": "Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.\n\n### Instruction:\nCome up with the input for the following task: \"Rearrange the given sentence to make it more concise.\"\n\n### Input:\nThe world's highest peak is Mount Everest, which has an elevation of 8,848 meters above sea level.\n\n### Response:\nMount Everest, the world's highest peak with an elevation of 8,848 meters above sea level."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 13571,
+      "record": {
+        "instruction": "Characterize the following words: \"ambition\"",
+        "input": "",
+        "output": "Ambition is a strong drive or motivation to achieve a goal or succeed. It can refer to the eager and determined pursuit of success or accomplishment, especially in a career. Ambition can also refer to striving for or wanting something greater or higher than oneself.",
+        "text": "Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nCharacterize the following words: \"ambition\"\n\n### Response:\nAmbition is a strong drive or motivation to achieve a goal or succeed. It can refer to the eager and determined pursuit of success or accomplishment, especially in a career. Ambition can also refer to striving for or wanting something greater or higher than oneself."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 16019,
+      "record": {
+        "instruction": "Arrange the following ingredients in order of the amount needed for this recipe.",
+        "input": "sugar, butter, eggs",
+        "output": "Butter, eggs, sugar. Butter is the largest ingredient of the three, followed by eggs and sugar.",
+        "text": "Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.\n\n### Instruction:\nArrange the following ingredients in order of the amount needed for this recipe.\n\n### Input:\nsugar, butter, eggs\n\n### Response:\nButter, eggs, sugar. Butter is the largest ingredient of the three, followed by eggs and sugar."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 20433,
+      "record": {
+        "instruction": "Refactor this code to reduce complexity.",
+        "input": "if ( words.length == 0 ) { \n  return -1; \n} \nif ( words.length == 1 ) { \n  return 0; \n}",
+        "output": "if ( words.length <= 1 ) { \n  return words.length - 1; \n}",
+        "text": "Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.\n\n### Instruction:\nRefactor this code to reduce complexity.\n\n### Input:\nif ( words.length == 0 ) { \n  return -1; \n} \nif ( words.length == 1 ) { \n  return 0; \n}\n\n### Response:\nif ( words.length <= 1 ) { \n  return words.length - 1; \n}"
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 21156,
+      "record": {
+        "instruction": "Generate a list of keywords for a search engine optimization campaign targeting \"coffee machines\".",
+        "input": "",
+        "output": "coffee machine, espresso machine, bean to cup machine, drip coffee maker, coffee maker, cafe quality, filter coffee machine, home coffee machine, automatic coffee machine, commercial coffee machine, electric coffee machine.",
+        "text": "Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nGenerate a list of keywords for a search engine optimization campaign targeting \"coffee machines\".\n\n### Response:\ncoffee machine, espresso machine, bean to cup machine, drip coffee maker, coffee maker, cafe quality, filter coffee machine, home coffee machine, automatic coffee machine, commercial coffee machine, electric coffee machine."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 25818,
+      "record": {
+        "instruction": "Construct a hyperbole that captures the color of the sunset.",
+        "input": "",
+        "output": "The colors of the sunset were so vibrant that it seemed as if the sky was exploding with color.",
+        "text": "Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nConstruct a hyperbole that captures the color of the sunset.\n\n### Response:\nThe colors of the sunset were so vibrant that it seemed as if the sky was exploding with color."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 27728,
+      "record": {
+        "instruction": "Find the day of the week of the following date.",
+        "input": "July 16, 2020",
+        "output": "The day of the week is Thursday.",
+        "text": "Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.\n\n### Instruction:\nFind the day of the week of the following date.\n\n### Input:\nJuly 16, 2020\n\n### Response:\nThe day of the week is Thursday."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 28730,
+      "record": {
+        "instruction": "Come up with an analogy for photosynthesis.",
+        "input": "",
+        "output": "Photosynthesis is like a factory, where the raw materials (carbon dioxide and water in this case) are taken in and turned into a valuable product (sugar and oxygen).",
+        "text": "Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nCome up with an analogy for photosynthesis.\n\n### Response:\nPhotosynthesis is like a factory, where the raw materials (carbon dioxide and water in this case) are taken in and turned into a valuable product (sugar and oxygen)."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 31322,
+      "record": {
+        "instruction": "Analyze the given story and tell me what kind of positive attributes it carries.",
+        "input": "Alice is a young woman who has always felt stifled by her parents, who are conservative and controlling. But when she goes to college, she finds a new sense of herself and discovers an independence and spirit that she never knew she had.",
+        "output": "The story of Alice carries positive attributes such as resilience, determination, self-discovery and courage. Alice faces the challenge of breaking away from her conservative and controlling parents and finds the strength to become independent and discover her true self. This story conveys the message of self-empowerment and encourages readers to have the courage to overcome difficult barriers and be true to themselves.",
+        "text": "Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.\n\n### Instruction:\nAnalyze the given story and tell me what kind of positive attributes it carries.\n\n### Input:\nAlice is a young woman who has always felt stifled by her parents, who are conservative and controlling. But when she goes to college, she finds a new sense of herself and discovers an independence and spirit that she never knew she had.\n\n### Response:\nThe story of Alice carries positive attributes such as resilience, determination, self-discovery and courage. Alice faces the challenge of breaking away from her conservative and controlling parents and finds the strength to become independent and discover her true self. This story conveys the message of self-empowerment and encourages readers to have the courage to overcome difficult barriers and be true to themselves."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 34183,
+      "record": {
+        "instruction": "Explain an application for the Bernoulli Distribution.",
+        "input": "",
+        "output": "The Bernoulli Distribution is a discrete probability distribution used to model a situation in which there are only two possible outcomes. It is commonly used in the field of statistics and applied to a wide range of problems. For example, it can be used to model the probability of success in a medical trial by finding the probability of a patient being cured. It can also be used in finance to model the probability of a stock market crash or gain in a given period of time. Additionally, it can be used for predicting customer loyalty, predicting online clicks, and modeling coin flips.",
+        "text": "Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nExplain an application for the Bernoulli Distribution.\n\n### Response:\nThe Bernoulli Distribution is a discrete probability distribution used to model a situation in which there are only two possible outcomes. It is commonly used in the field of statistics and applied to a wide range of problems. For example, it can be used to model the probability of success in a medical trial by finding the probability of a patient being cured. It can also be used in finance to model the probability of a stock market crash or gain in a given period of time. Additionally, it can be used for predicting customer loyalty, predicting online clicks, and modeling coin flips."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 37295,
+      "record": {
+        "instruction": "Explain how humans can help to conserve the environment",
+        "input": "",
+        "output": "Humans can help to conserve the environment by reducing their consumption of resources, using alternative energy sources, planting trees, reducing waste, and engaging in sustainable practices such as composting, recycling, and reusing materials. Additionally, people can encourage others to join in environmental conservation efforts, participate in campaigns to protect endangered wildlife and natural habitats, or give monetary donations to environmental organizations.",
+        "text": "Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nExplain how humans can help to conserve the environment\n\n### Response:\nHumans can help to conserve the environment by reducing their consumption of resources, using alternative energy sources, planting trees, reducing waste, and engaging in sustainable practices such as composting, recycling, and reusing materials. Additionally, people can encourage others to join in environmental conservation efforts, participate in campaigns to protect endangered wildlife and natural habitats, or give monetary donations to environmental organizations."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 39952,
+      "record": {
+        "instruction": "Transform the given sentence into the active voice and output the result.",
+        "input": "The presentation was given by me.",
+        "output": "I gave the presentation.",
+        "text": "Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.\n\n### Instruction:\nTransform the given sentence into the active voice and output the result.\n\n### Input:\nThe presentation was given by me.\n\n### Response:\nI gave the presentation."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 43669,
+      "record": {
+        "instruction": "Based on the description, name the type of chart.",
+        "input": "A chart that consists of four quadrants defined by a pair of perpendicular lines drawn through a centerpoint.",
+        "output": "A scatter plot.",
+        "text": "Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.\n\n### Instruction:\nBased on the description, name the type of chart.\n\n### Input:\nA chart that consists of four quadrants defined by a pair of perpendicular lines drawn through a centerpoint.\n\n### Response:\nA scatter plot."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 46665,
+      "record": {
+        "instruction": "You are given a word and your task is to create a riddle about that word.",
+        "input": "Home",
+        "output": "What is the place you always return to, which is warm and cozy and a safe haven from disasters? Answer: Home.",
+        "text": "Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.\n\n### Instruction:\nYou are given a word and your task is to create a riddle about that word.\n\n### Input:\nHome\n\n### Response:\nWhat is the place you always return to, which is warm and cozy and a safe haven from disasters? Answer: Home."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 46908,
+      "record": {
+        "instruction": "Write a metaphor to describe the experience of falling in love.",
+        "input": "",
+        "output": "Falling in love is like jumping into a river and letting it take you wherever it wants to go.",
+        "text": "Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nWrite a metaphor to describe the experience of falling in love.\n\n### Response:\nFalling in love is like jumping into a river and letting it take you wherever it wants to go."
+      }
+    },
+    {
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_index": 51698,
+      "record": {
+        "instruction": "Given a premise, generate a tagline that effectively sums up the premise.",
+        "input": "A computer game in which the player takes control of a robot and attempts to save the world from an alien invasion.",
+        "output": "Be the hero the world needs - save it from the alien invasion in this action-packed robot game!",
+        "text": "Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.\n\n### Instruction:\nGiven a premise, generate a tagline that effectively sums up the premise.\n\n### Input:\nA computer game in which the player takes control of a robot and attempts to save the world from an alien invasion.\n\n### Response:\nBe the hero the world needs - save it from the alien invasion in this action-packed robot game!"
+      }
+    }
+  ]
+}

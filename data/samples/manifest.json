@@ -1,0 +1,76 @@
+{
+  "datasets": [
+    {
+      "dataset_key": "gsm8k",
+      "source_dataset": "openai/gsm8k",
+      "source_config": "main",
+      "source_split": "test",
+      "source_url": "https://huggingface.co/datasets/openai/gsm8k",
+      "license": "MIT",
+      "total_source_rows": 1319,
+      "sampled_rows": 20,
+      "sampling_seed": 42,
+      "file": "gsm8k_sample_20.json"
+    },
+    {
+      "dataset_key": "medqa",
+      "source_dataset": "GBaker/MedQA-USMLE-4-options",
+      "source_config": "default",
+      "source_split": "test",
+      "source_url": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options",
+      "license": "MIT",
+      "total_source_rows": 1273,
+      "sampled_rows": 20,
+      "sampling_seed": 42,
+      "file": "medqa_sample_20.json"
+    },
+    {
+      "dataset_key": "humaneval",
+      "source_dataset": "openai/openai_humaneval",
+      "source_config": "openai_humaneval",
+      "source_split": "test",
+      "source_url": "https://huggingface.co/datasets/openai/openai_humaneval",
+      "license": "MIT",
+      "total_source_rows": 164,
+      "sampled_rows": 20,
+      "sampling_seed": 42,
+      "file": "humaneval_sample_20.json"
+    },
+    {
+      "dataset_key": "arc_c",
+      "source_dataset": "allenai/ai2_arc",
+      "source_config": "ARC-Challenge",
+      "source_split": "test",
+      "source_url": "https://huggingface.co/datasets/allenai/ai2_arc",
+      "license": "CC-BY-SA-4.0",
+      "total_source_rows": 1172,
+      "sampled_rows": 20,
+      "sampling_seed": 42,
+      "file": "arc_c_sample_20.json"
+    },
+    {
+      "dataset_key": "mmlu",
+      "source_dataset": "cais/mmlu",
+      "source_config": "all",
+      "source_split": "test",
+      "source_url": "https://huggingface.co/datasets/cais/mmlu",
+      "license": "MIT",
+      "total_source_rows": 14042,
+      "sampled_rows": 20,
+      "sampling_seed": 42,
+      "file": "mmlu_sample_20.json"
+    },
+    {
+      "dataset_key": "alpaca",
+      "source_dataset": "tatsu-lab/alpaca",
+      "source_config": "default",
+      "source_split": "train",
+      "source_url": "https://huggingface.co/datasets/tatsu-lab/alpaca",
+      "license": "CC-BY-NC-4.0",
+      "total_source_rows": 52002,
+      "sampled_rows": 20,
+      "sampling_seed": 42,
+      "file": "alpaca_sample_20.json"
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "domain": "math",
+  "budget_ratio": 0.25,
+  "runs": {
+    "random": {
+      "17": {
+        "final": {
+          "primary_metric": 44.88,
+          "metric_name": "GSM8K",
+          "fallback_accuracy": 44.81,
+          "format_rate": 98.56,
+          "em_count": 592,
+          "n": 1319,
+          "ppl": 7.643,
+          "arc_c": 25.33,
+          "mmlu": 26.25
+        },
+        "checkpoints": [
+          {
+            "primary_metric": 37.11,
+            "metric_name": "GSM8K",
+            "fallback_accuracy": 37.5,
+            "format_rate": 97.66,
+            "em_count": 95,
+            "n": 256,
+            "ppl": 7.499,
+            "step": 62,
+            "tokens": 681233
+          },
+          {
+            "primary_metric": 36.72,
+            "metric_name": "GSM8K",
+            "fallback_accuracy": 36.72,
+            "format_rate": 97.66,
+            "em_count": 94,
+            "n": 256,
+            "ppl": 7.43,
+            "step": 125,
+            "tokens": 1371738
+          },
+          {
+            "primary_metric": 46.09,
+            "metric_name": "GSM8K",
+            "fallback_accuracy": 46.09,
+            "format_rate": 98.05,
+            "em_count": 118,
+            "n": 256,
+            "ppl": 7.631,
+            "step": 188,
+            "tokens": 2063318
+          }
+        ],
+        "total_steps": 250,
+        "total_tokens": 2743476,
+        "wall_time_sec": 515.04,
+        "final_train_loss": 1.4169
+      }
+    },
+    "perplexity": {
+      "17": {
+        "final": {
+          "primary_metric": 49.51,
+          "metric_name": "GSM8K",
+          "fallback_accuracy": 49.43,
+          "format_rate": 98.48,
+          "em_count": 653,
+          "n": 1319,
+          "ppl": 7.881,
+          "arc_c": 29.0,
+          "mmlu": 29.5
+        },
+        "checkpoints": [],
+        "total_steps": 250,
+        "total_tokens": 1998380,
+        "wall_time_sec": 364.3,
+        "final_train_loss": 0.2479
+      }
+    },
+    "dsir": {
+      "17": {
+        "final": {
+          "primary_metric": 47.08,
+          "metric_name": "GSM8K",
+          "fallback_accuracy": 47.16,
+          "format_rate": 98.41,
+          "em_count": 621,
+          "n": 1319,
+          "ppl": 7.642,
+          "arc_c": 26.67,
+          "mmlu": 27.75
+        },
+        "checkpoints": [],
+        "total_steps": 250,
+        "total_tokens": 3182690,
+        "wall_time_sec": 370.34,
+        "final_train_loss": 1.5534
+      }
+    },
+    "doremi": {
+      "17": {
+        "final": {
+          "primary_metric": 45.11,
+          "metric_name": "GSM8K",
+          "fallback_accuracy": 45.19,
+          "format_rate": 98.79,
+          "em_count": 595,
+          "n": 1319,
+          "ppl": 7.671,
+          "arc_c": 28.0,
+          "mmlu": 30.5
+        },
+        "checkpoints": [],
+        "total_steps": 250,
+        "total_tokens": 2743768,
+        "wall_time_sec": 368.33,
+        "final_train_loss": 1.3485
+      }
+    },
+    "less": {
+      "17": {
+        "final": {
+          "primary_metric": 48.22,
+          "metric_name": "GSM8K",
+          "fallback_accuracy": 48.22,
+          "format_rate": 99.09,
+          "em_count": 636,
+          "n": 1319,
+          "ppl": 8.029,
+          "arc_c": 25.0,
+          "mmlu": 26.75
+        },
+        "checkpoints": [],
+        "total_steps": 250,
+        "total_tokens": 1510460,
+        "wall_time_sec": 362.13,
+        "final_train_loss": 0.2819
+      }
+    },
+    "ekfac_influence": {
+      "17": {
+        "final": {
+          "primary_metric": 48.45,
+          "metric_name": "GSM8K",
+          "fallback_accuracy": 48.29,
+          "format_rate": 99.09,
+          "em_count": 639,
+          "n": 1319,
+          "ppl": 8.051,
+          "arc_c": 25.33,
+          "mmlu": 26.75
+        },
+        "checkpoints": [
+          {
+            "primary_metric": 38.28,
+            "metric_name": "GSM8K",
+            "fallback_accuracy": 38.28,
+            "format_rate": 98.05,
+            "em_count": 98,
+            "n": 256,
+            "ppl": 7.888,
+            "step": 62,
+            "tokens": 376032
+          },
+          {
+            "primary_metric": 44.53,
+            "metric_name": "GSM8K",
+            "fallback_accuracy": 44.53,
+            "format_rate": 98.44,
+            "em_count": 114,
+            "n": 256,
+            "ppl": 7.941,
+            "step": 125,
+            "tokens": 756896
+          },
+          {
+            "primary_metric": 46.09,
+            "metric_name": "GSM8K",
+            "fallback_accuracy": 46.09,
+            "format_rate": 100.0,
+            "em_count": 118,
+            "n": 256,
+            "ppl": 8.048,
+            "step": 188,
+            "tokens": 1140029
+          }
+        ],
+        "total_steps": 250,
+        "total_tokens": 1513792,
+        "wall_time_sec": 516.73,
+        "final_train_loss": 0.2611
+      }
+    },
+    "fac": {
+      "17": {
+        "final": {
+          "primary_metric": 45.41,
+          "metric_name": "GSM8K",
+          "fallback_accuracy": 45.72,
+          "format_rate": 97.95,
+          "em_count": 599,
+          "n": 1319,
+          "ppl": 7.664,
+          "arc_c": 26.0,
+          "mmlu": 29.25
+        },
+        "checkpoints": [],
+        "total_steps": 250,
+        "total_tokens": 2567714,
+        "wall_time_sec": 369.76,
+        "final_train_loss": 1.4412
+      }
+    },
+    "sdv_full": {
+      "17": {
+        "final": {
+          "primary_metric": 48.45,
+          "metric_name": "GSM8K",
+          "fallback_accuracy": 48.45,
+          "format_rate": 98.86,
+          "em_count": 639,
+          "n": 1319,
+          "ppl": 8.002,
+          "arc_c": 25.33,
+          "mmlu": 27.25
+        },
+        "checkpoints": [
+          {
+            "primary_metric": 39.06,
+            "metric_name": "GSM8K",
+            "fallback_accuracy": 39.06,
+            "format_rate": 98.44,
+            "em_count": 100,
+            "n": 256,
+            "ppl": 7.858,
+            "step": 62,
+            "tokens": 450059
+          },
+          {
+            "primary_metric": 45.31,
+            "metric_name": "GSM8K",
+            "fallback_accuracy": 45.7,
+            "format_rate": 98.83,
+            "em_count": 116,
+            "n": 256,
+            "ppl": 7.912,
+            "step": 125,
+            "tokens": 909181
+          },
+          {
+            "primary_metric": 46.88,
+            "metric_name": "GSM8K",
+            "fallback_accuracy": 46.88,
+            "format_rate": 98.83,
+            "em_count": 120,
+            "n": 256,
+            "ppl": 8.003,
+            "step": 188,
+            "tokens": 1365592
+          }
+        ],
+        "total_steps": 250,
+        "total_tokens": 1818362,
+        "wall_time_sec": 505.88,
+        "final_train_loss": 0.2471
+      }
+    }
+  },
+  "base": {
+    "primary_metric": 37.68,
+    "metric_name": "GSM8K",
+    "fallback_accuracy": 38.21,
+    "format_rate": 96.97,
+    "em_count": 497,
+    "n": 1319,
+    "ppl": 7.721,
+    "arc_c": 41.33,
+    "mmlu": 38.5
+  },
+  "scan_time_sec": 524.62,
+  "sdv_initial_coverage_curve": [
+    0.866,
+    0.9205,
+    0.9427,
+    0.9549,
+    0.9626,
+    0.968,
+    0.972,
+    0.975,
+    0.9775,
+    0.9795,
+    0.9811,
+    0.9825,
+    0.9837,
+    0.9848,
+    0.9857,
+    0.9864,
+    0.9871,
+    0.9878,
+    0.9883,
+    0.9888,
+    0.9893,
+    0.9897,
+    0.9901,
+    0.9905,
+    0.9908,
+    0.9911,
+    0.9914,
+    0.9917,
+    0.9919,
+    0.9922,
+    0.9924,
+    0.9926,
+    0.9928,
+    0.993,
+    0.9931,
+    0.9933,
+    0.9935,
+    0.9936,
+    0.9937,
+    0.9939,
+    0.994,
+    0.9941,
+    0.9942,
+    0.9943,
+    0.9945,
+    0.9946,
+    0.9947,
+    0.9947,
+    0.9948,
+    0.9949,
+    0.995,
+    0.9951,
+    0.9952,
+    0.9952,
+    0.9953,
+    0.9954,
+    0.9954,
+    0.9955,
+    0.9956,
+    0.9956,
+    0.9957,
+    0.9957,
+    0.9958,
+    0.9958,
+    0.9959,
+    0.9959,
+    0.996,
+    0.996,
+    0.9961,
+    0.9961,
+    0.9962,
+    0.9962,
+    0.9962,
+    0.9963,
+    0.9963,
+    0.9964,
+    0.9964,
+    0.9964,
+    0.9965,
+    0.9965,
+    0.9965,
+    0.9966,
+    0.9966,
+    0.9966,
+    0.9966,
+    0.9967,
+    0.9967,
+    0.9967,
+    0.9968,
+    0.9968,
+    0.9968,
+    0.9968,
+    0.9969,
+    0.9969,
+    0.9969,
+    0.9969,
+    0.9969,
+    0.997,
+    0.997,
+    0.997
+  ],
+  "summary": {
+    "random": {
+      "mean_acc": 44.88,
+      "std_acc": 0.0,
+      "mean_ppl": 7.64,
+      "std_ppl": 0.0,
+      "n_seeds": 1
+    },
+    "perplexity": {
+      "mean_acc": 49.51,
+      "std_acc": 0.0,
+      "mean_ppl": 7.88,
+      "std_ppl": 0.0,
+      "n_seeds": 1
+    },
+    "dsir": {
+      "mean_acc": 47.08,
+      "std_acc": 0.0,
+      "mean_ppl": 7.64,
+      "std_ppl": 0.0,
+      "n_seeds": 1
+    },
+    "doremi": {
+      "mean_acc": 45.11,
+      "std_acc": 0.0,
+      "mean_ppl": 7.67,
+      "std_ppl": 0.0,
+      "n_seeds": 1
+    },
+    "less": {
+      "mean_acc": 48.22,
+      "std_acc": 0.0,
+      "mean_ppl": 8.03,
+      "std_ppl": 0.0,
+      "n_seeds": 1
+    },
+    "ekfac_influence": {
+      "mean_acc": 48.45,
+      "std_acc": 0.0,
+      "mean_ppl": 8.05,
+      "std_ppl": 0.0,
+      "n_seeds": 1
+    },
+    "fac": {
+      "mean_acc": 45.41,
+      "std_acc": 0.0,
+      "mean_ppl": 7.66,
+      "std_ppl": 0.0,
+      "n_seeds": 1
+    },
+    "sdv_full": {
+      "mean_acc": 48.45,
+      "std_acc": 0.0,
+      "mean_ppl": 8.0,
+      "std_ppl": 0.0,
+      "n_seeds": 1
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "math": {
+    "pool_size": 16000,
+    "web_count": 11200,
+    "reasoning_count": 4800,
+    "removed_contaminated_or_dup": 0,
+    "test_size": 1319,
+    "reference_size": 128
+  },
+  "code": {
+    "pool_size": 10000,
+    "general_count": 7000,
+    "algo_count": 3000,
+    "removed_contaminated_or_dup": 139,
+    "test_size": 164,
+    "reference_size": 96
+  },
+  "biomed": {
+    "pool_size": 12000,
+    "pubmed_count": 8400,
+    "clinical_count": 3600,
+    "removed_contaminated_or_dup": 2523,
+    "test_size": 1273,
+    "reference_size": 128
+  },
+  "general_inst": {
+    "arc_c": 300,
+    "mmlu": 400,
+    "inst_pool": 3815,
+    "inst_eval_prompts": 60
+  }
+}

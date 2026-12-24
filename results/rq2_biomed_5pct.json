@@ -1,0 +1,712 @@
+{
+  "domain": "biomed",
+  "budget_ratio": 0.05,
+  "runs": {
+    "random": {
+      "17": {
+        "final": {
+          "primary_metric": 33.15,
+          "metric_name": "MedQA",
+          "correct": 422,
+          "n": 1273,
+          "ppl": 6.284
+        },
+        "checkpoints": [
+          {
+            "primary_metric": 31.64,
+            "metric_name": "MedQA",
+            "correct": 81,
+            "n": 256,
+            "ppl": 6.162,
+            "step": 10,
+            "tokens": 102970
+          },
+          {
+            "primary_metric": 30.47,
+            "metric_name": "MedQA",
+            "correct": 78,
+            "n": 256,
+            "ppl": 6.127,
+            "step": 19,
+            "tokens": 194427
+          },
+          {
+            "primary_metric": 31.64,
+            "metric_name": "MedQA",
+            "correct": 81,
+            "n": 256,
+            "ppl": 6.24,
+            "step": 28,
+            "tokens": 285651
+          }
+        ],
+        "total_steps": 38,
+        "total_tokens": 388390,
+        "wall_time_sec": 91.34,
+        "final_train_loss": 1.4527
+      },
+      "29": {
+        "final": {
+          "primary_metric": 34.25,
+          "metric_name": "MedQA",
+          "correct": 436,
+          "n": 1273,
+          "ppl": 6.264
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 375315,
+        "wall_time_sec": 57.2,
+        "final_train_loss": 1.5094
+      },
+      "43": {
+        "final": {
+          "primary_metric": 32.13,
+          "metric_name": "MedQA",
+          "correct": 409,
+          "n": 1273,
+          "ppl": 6.286
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 369993,
+        "wall_time_sec": 57.71,
+        "final_train_loss": 1.5137
+      }
+    },
+    "perplexity": {
+      "17": {
+        "final": {
+          "primary_metric": 30.4,
+          "metric_name": "MedQA",
+          "correct": 387,
+          "n": 1273,
+          "ppl": 6.354
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 489050,
+        "wall_time_sec": 58.93,
+        "final_train_loss": 1.0113
+      },
+      "29": {
+        "final": {
+          "primary_metric": 30.71,
+          "metric_name": "MedQA",
+          "correct": 391,
+          "n": 1273,
+          "ppl": 6.37
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 488528,
+        "wall_time_sec": 57.79,
+        "final_train_loss": 1.0174
+      },
+      "43": {
+        "final": {
+          "primary_metric": 31.89,
+          "metric_name": "MedQA",
+          "correct": 406,
+          "n": 1273,
+          "ppl": 6.367
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 488084,
+        "wall_time_sec": 58.88,
+        "final_train_loss": 1.0277
+      }
+    },
+    "dsir": {
+      "17": {
+        "final": {
+          "primary_metric": 35.9,
+          "metric_name": "MedQA",
+          "correct": 457,
+          "n": 1273,
+          "ppl": 6.289
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 289293,
+        "wall_time_sec": 56.94,
+        "final_train_loss": 1.3054
+      },
+      "29": {
+        "final": {
+          "primary_metric": 35.43,
+          "metric_name": "MedQA",
+          "correct": 451,
+          "n": 1273,
+          "ppl": 6.279
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 288725,
+        "wall_time_sec": 56.54,
+        "final_train_loss": 1.3921
+      },
+      "43": {
+        "final": {
+          "primary_metric": 35.59,
+          "metric_name": "MedQA",
+          "correct": 453,
+          "n": 1273,
+          "ppl": 6.292
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 289019,
+        "wall_time_sec": 56.63,
+        "final_train_loss": 1.4513
+      }
+    },
+    "doremi": {
+      "17": {
+        "final": {
+          "primary_metric": 30.56,
+          "metric_name": "MedQA",
+          "correct": 389,
+          "n": 1273,
+          "ppl": 6.285
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 305336,
+        "wall_time_sec": 56.67,
+        "final_train_loss": 1.4097
+      },
+      "29": {
+        "final": {
+          "primary_metric": 33.86,
+          "metric_name": "MedQA",
+          "correct": 431,
+          "n": 1273,
+          "ppl": 6.231
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 304925,
+        "wall_time_sec": 56.26,
+        "final_train_loss": 1.4042
+      },
+      "43": {
+        "final": {
+          "primary_metric": 31.11,
+          "metric_name": "MedQA",
+          "correct": 396,
+          "n": 1273,
+          "ppl": 6.27
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 304890,
+        "wall_time_sec": 56.35,
+        "final_train_loss": 1.4592
+      }
+    },
+    "less": {
+      "17": {
+        "final": {
+          "primary_metric": 34.41,
+          "metric_name": "MedQA",
+          "correct": 438,
+          "n": 1273,
+          "ppl": 7.111
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 168400,
+        "wall_time_sec": 55.69,
+        "final_train_loss": 1.1833
+      },
+      "29": {
+        "final": {
+          "primary_metric": 35.9,
+          "metric_name": "MedQA",
+          "correct": 457,
+          "n": 1273,
+          "ppl": 7.061
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 168110,
+        "wall_time_sec": 55.61,
+        "final_train_loss": 1.2424
+      },
+      "43": {
+        "final": {
+          "primary_metric": 35.82,
+          "metric_name": "MedQA",
+          "correct": 456,
+          "n": 1273,
+          "ppl": 7.118
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 168212,
+        "wall_time_sec": 55.59,
+        "final_train_loss": 1.2389
+      }
+    },
+    "ekfac_influence": {
+      "17": {
+        "final": {
+          "primary_metric": 34.33,
+          "metric_name": "MedQA",
+          "correct": 437,
+          "n": 1273,
+          "ppl": 7.103
+        },
+        "checkpoints": [
+          {
+            "primary_metric": 30.47,
+            "metric_name": "MedQA",
+            "correct": 78,
+            "n": 256,
+            "ppl": 6.932,
+            "step": 10,
+            "tokens": 48173
+          },
+          {
+            "primary_metric": 33.2,
+            "metric_name": "MedQA",
+            "correct": 85,
+            "n": 256,
+            "ppl": 7.032,
+            "step": 19,
+            "tokens": 92424
+          },
+          {
+            "primary_metric": 34.77,
+            "metric_name": "MedQA",
+            "correct": 89,
+            "n": 256,
+            "ppl": 7.092,
+            "step": 28,
+            "tokens": 135997
+          }
+        ],
+        "total_steps": 38,
+        "total_tokens": 185051,
+        "wall_time_sec": 90.31,
+        "final_train_loss": 1.1932
+      },
+      "29": {
+        "final": {
+          "primary_metric": 34.64,
+          "metric_name": "MedQA",
+          "correct": 441,
+          "n": 1273,
+          "ppl": 7.103
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 184784,
+        "wall_time_sec": 55.96,
+        "final_train_loss": 1.1964
+      },
+      "43": {
+        "final": {
+          "primary_metric": 33.39,
+          "metric_name": "MedQA",
+          "correct": 425,
+          "n": 1273,
+          "ppl": 7.132
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 184860,
+        "wall_time_sec": 56.26,
+        "final_train_loss": 1.2614
+      }
+    },
+    "fac": {
+      "17": {
+        "final": {
+          "primary_metric": 34.64,
+          "metric_name": "MedQA",
+          "correct": 441,
+          "n": 1273,
+          "ppl": 6.311
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 344516,
+        "wall_time_sec": 56.95,
+        "final_train_loss": 1.3993
+      },
+      "29": {
+        "final": {
+          "primary_metric": 33.94,
+          "metric_name": "MedQA",
+          "correct": 432,
+          "n": 1273,
+          "ppl": 6.311
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 345933,
+        "wall_time_sec": 56.89,
+        "final_train_loss": 1.4414
+      },
+      "43": {
+        "final": {
+          "primary_metric": 33.15,
+          "metric_name": "MedQA",
+          "correct": 422,
+          "n": 1273,
+          "ppl": 6.269
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 346289,
+        "wall_time_sec": 56.42,
+        "final_train_loss": 1.4496
+      }
+    },
+    "sdv_sel": {
+      "17": {
+        "final": {
+          "primary_metric": 33.86,
+          "metric_name": "MedQA",
+          "correct": 431,
+          "n": 1273,
+          "ppl": 7.072
+        },
+        "checkpoints": [
+          {
+            "primary_metric": 29.3,
+            "metric_name": "MedQA",
+            "correct": 75,
+            "n": 256,
+            "ppl": 6.934,
+            "step": 10,
+            "tokens": 78651
+          },
+          {
+            "primary_metric": 32.42,
+            "metric_name": "MedQA",
+            "correct": 83,
+            "n": 256,
+            "ppl": 7.003,
+            "step": 19,
+            "tokens": 149729
+          },
+          {
+            "primary_metric": 33.2,
+            "metric_name": "MedQA",
+            "correct": 85,
+            "n": 256,
+            "ppl": 7.06,
+            "step": 28,
+            "tokens": 216844
+          }
+        ],
+        "total_steps": 38,
+        "total_tokens": 292901,
+        "wall_time_sec": 154.43,
+        "final_train_loss": 1.3297
+      },
+      "29": {
+        "final": {
+          "primary_metric": 33.78,
+          "metric_name": "MedQA",
+          "correct": 430,
+          "n": 1273,
+          "ppl": 7.06
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 292492,
+        "wall_time_sec": 121.9,
+        "final_train_loss": 1.3993
+      },
+      "43": {
+        "final": {
+          "primary_metric": 32.68,
+          "metric_name": "MedQA",
+          "correct": 416,
+          "n": 1273,
+          "ppl": 7.022
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 292321,
+        "wall_time_sec": 121.15,
+        "final_train_loss": 1.3495
+      }
+    },
+    "sdv_full": {
+      "17": {
+        "final": {
+          "primary_metric": 35.98,
+          "metric_name": "MedQA",
+          "correct": 458,
+          "n": 1273,
+          "ppl": 7.01
+        },
+        "checkpoints": [
+          {
+            "primary_metric": 28.52,
+            "metric_name": "MedQA",
+            "correct": 73,
+            "n": 256,
+            "ppl": 6.903,
+            "step": 10,
+            "tokens": 82684
+          },
+          {
+            "primary_metric": 34.77,
+            "metric_name": "MedQA",
+            "correct": 89,
+            "n": 256,
+            "ppl": 6.954,
+            "step": 19,
+            "tokens": 155975
+          },
+          {
+            "primary_metric": 36.33,
+            "metric_name": "MedQA",
+            "correct": 93,
+            "n": 256,
+            "ppl": 7.0,
+            "step": 28,
+            "tokens": 231200
+          }
+        ],
+        "total_steps": 38,
+        "total_tokens": 311313,
+        "wall_time_sec": 89.55,
+        "final_train_loss": 1.2629
+      },
+      "29": {
+        "final": {
+          "primary_metric": 35.51,
+          "metric_name": "MedQA",
+          "correct": 452,
+          "n": 1273,
+          "ppl": 7.039
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 311465,
+        "wall_time_sec": 56.66,
+        "final_train_loss": 1.2892
+      },
+      "43": {
+        "final": {
+          "primary_metric": 35.19,
+          "metric_name": "MedQA",
+          "correct": 448,
+          "n": 1273,
+          "ppl": 7.004
+        },
+        "checkpoints": [],
+        "total_steps": 38,
+        "total_tokens": 311580,
+        "wall_time_sec": 56.39,
+        "final_train_loss": 1.3141
+      }
+    },
+    "full_corpus": {
+      "17": {
+        "final": {
+          "primary_metric": 36.84,
+          "metric_name": "MedQA",
+          "correct": 469,
+          "n": 1273,
+          "ppl": 5.953
+        },
+        "checkpoints": [],
+        "total_steps": 375,
+        "total_tokens": 3777170,
+        "wall_time_sec": 548.63,
+        "final_train_loss": 1.8768
+      }
+    }
+  },
+  "base": {
+    "primary_metric": 29.38,
+    "metric_name": "MedQA",
+    "correct": 374,
+    "n": 1273,
+    "ppl": 6.875
+  },
+  "scan_time_sec": 397.61,
+  "sdv_initial_coverage_curve": [
+    0.7985,
+    0.877,
+    0.9086,
+    0.9268,
+    0.9397,
+    0.948,
+    0.9542,
+    0.9587,
+    0.9625,
+    0.9657,
+    0.9687,
+    0.9711,
+    0.9732,
+    0.9749,
+    0.9764,
+    0.9776,
+    0.9788,
+    0.9799,
+    0.9809,
+    0.9817,
+    0.9825,
+    0.9832,
+    0.9839,
+    0.9846,
+    0.9851,
+    0.9856,
+    0.9861,
+    0.9865,
+    0.987,
+    0.9873,
+    0.9877,
+    0.988,
+    0.9884,
+    0.9887,
+    0.989,
+    0.9893,
+    0.9895,
+    0.9898,
+    0.99,
+    0.9902,
+    0.9905,
+    0.9907,
+    0.9908,
+    0.991,
+    0.9912,
+    0.9914,
+    0.9915,
+    0.9917,
+    0.9918,
+    0.992,
+    0.9921,
+    0.9922,
+    0.9924,
+    0.9925,
+    0.9926,
+    0.9927,
+    0.9928,
+    0.9929,
+    0.9931,
+    0.9932,
+    0.9933,
+    0.9934,
+    0.9934,
+    0.9935,
+    0.9936,
+    0.9937,
+    0.9938,
+    0.9939,
+    0.9939,
+    0.994,
+    0.9941,
+    0.9942,
+    0.9942,
+    0.9943,
+    0.9944,
+    0.9944,
+    0.9945,
+    0.9946,
+    0.9946,
+    0.9947,
+    0.9947,
+    0.9948,
+    0.9948,
+    0.9949,
+    0.9949,
+    0.995,
+    0.995,
+    0.9951,
+    0.9951,
+    0.9952,
+    0.9952,
+    0.9953,
+    0.9953,
+    0.9954,
+    0.9954,
+    0.9954,
+    0.9955,
+    0.9955,
+    0.9956,
+    0.9956
+  ],
+  "summary": {
+    "random": {
+      "mean_acc": 33.18,
+      "std_acc": 1.06,
+      "mean_ppl": 6.28,
+      "std_ppl": 0.01,
+      "n_seeds": 3
+    },
+    "perplexity": {
+      "mean_acc": 31.0,
+      "std_acc": 0.79,
+      "mean_ppl": 6.36,
+      "std_ppl": 0.01,
+      "n_seeds": 3
+    },
+    "dsir": {
+      "mean_acc": 35.64,
+      "std_acc": 0.24,
+      "mean_ppl": 6.29,
+      "std_ppl": 0.01,
+      "n_seeds": 3
+    },
+    "doremi": {
+      "mean_acc": 31.84,
+      "std_acc": 1.77,
+      "mean_ppl": 6.26,
+      "std_ppl": 0.03,
+      "n_seeds": 3
+    },
+    "less": {
+      "mean_acc": 35.38,
+      "std_acc": 0.84,
+      "mean_ppl": 7.1,
+      "std_ppl": 0.03,
+      "n_seeds": 3
+    },
+    "ekfac_influence": {
+      "mean_acc": 34.12,
+      "std_acc": 0.65,
+      "mean_ppl": 7.11,
+      "std_ppl": 0.02,
+      "n_seeds": 3
+    },
+    "fac": {
+      "mean_acc": 33.91,
+      "std_acc": 0.75,
+      "mean_ppl": 6.3,
+      "std_ppl": 0.02,
+      "n_seeds": 3
+    },
+    "sdv_sel": {
+      "mean_acc": 33.44,
+      "std_acc": 0.66,
+      "mean_ppl": 7.05,
+      "std_ppl": 0.03,
+      "n_seeds": 3
+    },
+    "sdv_full": {
+      "mean_acc": 35.56,
+      "std_acc": 0.4,
+      "mean_ppl": 7.02,
+      "std_ppl": 0.02,
+      "n_seeds": 3
+    },
+    "full_corpus": {
+      "mean_acc": 36.84,
+      "std_acc": 0.0,
+      "mean_ppl": 5.95,
+      "std_ppl": 0.0,
+      "n_seeds": 1
+    }
+  }
+}

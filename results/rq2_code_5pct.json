@@ -1,0 +1,712 @@
+{
+  "domain": "code",
+  "budget_ratio": 0.05,
+  "runs": {
+    "random": {
+      "17": {
+        "final": {
+          "primary_metric": 4.88,
+          "metric_name": "HumanEval",
+          "passed": 8,
+          "n": 164,
+          "ppl": 7.721
+        },
+        "checkpoints": [
+          {
+            "primary_metric": 2.44,
+            "metric_name": "HumanEval",
+            "passed": 4,
+            "n": 164,
+            "ppl": 7.377,
+            "step": 12,
+            "tokens": 74700
+          },
+          {
+            "primary_metric": 2.44,
+            "metric_name": "HumanEval",
+            "passed": 4,
+            "n": 164,
+            "ppl": 7.672,
+            "step": 24,
+            "tokens": 149569
+          },
+          {
+            "primary_metric": 5.49,
+            "metric_name": "HumanEval",
+            "passed": 9,
+            "n": 164,
+            "ppl": 7.463,
+            "step": 35,
+            "tokens": 216793
+          }
+        ],
+        "total_steps": 47,
+        "total_tokens": 290914,
+        "wall_time_sec": 133.37,
+        "final_train_loss": 1.0175
+      },
+      "29": {
+        "final": {
+          "primary_metric": 3.05,
+          "metric_name": "HumanEval",
+          "passed": 5,
+          "n": 164,
+          "ppl": 7.666
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 286479,
+        "wall_time_sec": 68.63,
+        "final_train_loss": 0.9286
+      },
+      "43": {
+        "final": {
+          "primary_metric": 2.44,
+          "metric_name": "HumanEval",
+          "passed": 4,
+          "n": 164,
+          "ppl": 7.587
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 301290,
+        "wall_time_sec": 68.7,
+        "final_train_loss": 1.0018
+      }
+    },
+    "perplexity": {
+      "17": {
+        "final": {
+          "primary_metric": 7.93,
+          "metric_name": "HumanEval",
+          "passed": 13,
+          "n": 164,
+          "ppl": 9.158
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 309792,
+        "wall_time_sec": 69.35,
+        "final_train_loss": 0.3447
+      },
+      "29": {
+        "final": {
+          "primary_metric": 4.88,
+          "metric_name": "HumanEval",
+          "passed": 8,
+          "n": 164,
+          "ppl": 9.149
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 309625,
+        "wall_time_sec": 68.71,
+        "final_train_loss": 0.3668
+      },
+      "43": {
+        "final": {
+          "primary_metric": 4.88,
+          "metric_name": "HumanEval",
+          "passed": 8,
+          "n": 164,
+          "ppl": 9.146
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 310206,
+        "wall_time_sec": 68.79,
+        "final_train_loss": 0.3414
+      }
+    },
+    "dsir": {
+      "17": {
+        "final": {
+          "primary_metric": 4.88,
+          "metric_name": "HumanEval",
+          "passed": 8,
+          "n": 164,
+          "ppl": 7.437
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 647719,
+        "wall_time_sec": 70.77,
+        "final_train_loss": 1.2548
+      },
+      "29": {
+        "final": {
+          "primary_metric": 4.27,
+          "metric_name": "HumanEval",
+          "passed": 7,
+          "n": 164,
+          "ppl": 7.521
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 647899,
+        "wall_time_sec": 70.58,
+        "final_train_loss": 1.2275
+      },
+      "43": {
+        "final": {
+          "primary_metric": 4.27,
+          "metric_name": "HumanEval",
+          "passed": 7,
+          "n": 164,
+          "ppl": 7.489
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 647993,
+        "wall_time_sec": 70.26,
+        "final_train_loss": 1.1996
+      }
+    },
+    "doremi": {
+      "17": {
+        "final": {
+          "primary_metric": 5.49,
+          "metric_name": "HumanEval",
+          "passed": 9,
+          "n": 164,
+          "ppl": 7.641
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 306427,
+        "wall_time_sec": 68.36,
+        "final_train_loss": 0.943
+      },
+      "29": {
+        "final": {
+          "primary_metric": 3.66,
+          "metric_name": "HumanEval",
+          "passed": 6,
+          "n": 164,
+          "ppl": 7.709
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 306454,
+        "wall_time_sec": 69.04,
+        "final_train_loss": 0.8996
+      },
+      "43": {
+        "final": {
+          "primary_metric": 4.88,
+          "metric_name": "HumanEval",
+          "passed": 8,
+          "n": 164,
+          "ppl": 7.66
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 305988,
+        "wall_time_sec": 69.18,
+        "final_train_loss": 0.8619
+      }
+    },
+    "less": {
+      "17": {
+        "final": {
+          "primary_metric": 4.27,
+          "metric_name": "HumanEval",
+          "passed": 7,
+          "n": 164,
+          "ppl": 12.315
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 179205,
+        "wall_time_sec": 68.45,
+        "final_train_loss": 0.4212
+      },
+      "29": {
+        "final": {
+          "primary_metric": 4.27,
+          "metric_name": "HumanEval",
+          "passed": 7,
+          "n": 164,
+          "ppl": 12.4
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 179190,
+        "wall_time_sec": 68.1,
+        "final_train_loss": 0.4538
+      },
+      "43": {
+        "final": {
+          "primary_metric": 4.88,
+          "metric_name": "HumanEval",
+          "passed": 8,
+          "n": 164,
+          "ppl": 12.336
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 179218,
+        "wall_time_sec": 68.45,
+        "final_train_loss": 0.4566
+      }
+    },
+    "ekfac_influence": {
+      "17": {
+        "final": {
+          "primary_metric": 6.71,
+          "metric_name": "HumanEval",
+          "passed": 11,
+          "n": 164,
+          "ppl": 12.837
+        },
+        "checkpoints": [
+          {
+            "primary_metric": 6.1,
+            "metric_name": "HumanEval",
+            "passed": 10,
+            "n": 164,
+            "ppl": 10.314,
+            "step": 12,
+            "tokens": 46517
+          },
+          {
+            "primary_metric": 7.32,
+            "metric_name": "HumanEval",
+            "passed": 12,
+            "n": 164,
+            "ppl": 12.5,
+            "step": 24,
+            "tokens": 92262
+          },
+          {
+            "primary_metric": 4.88,
+            "metric_name": "HumanEval",
+            "passed": 8,
+            "n": 164,
+            "ppl": 12.276,
+            "step": 35,
+            "tokens": 134839
+          }
+        ],
+        "total_steps": 47,
+        "total_tokens": 181200,
+        "wall_time_sec": 136.92,
+        "final_train_loss": 0.4349
+      },
+      "29": {
+        "final": {
+          "primary_metric": 4.88,
+          "metric_name": "HumanEval",
+          "passed": 8,
+          "n": 164,
+          "ppl": 12.739
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 181142,
+        "wall_time_sec": 69.13,
+        "final_train_loss": 0.4445
+      },
+      "43": {
+        "final": {
+          "primary_metric": 6.71,
+          "metric_name": "HumanEval",
+          "passed": 11,
+          "n": 164,
+          "ppl": 12.933
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 181143,
+        "wall_time_sec": 68.49,
+        "final_train_loss": 0.4498
+      }
+    },
+    "fac": {
+      "17": {
+        "final": {
+          "primary_metric": 6.1,
+          "metric_name": "HumanEval",
+          "passed": 10,
+          "n": 164,
+          "ppl": 8.022
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 241371,
+        "wall_time_sec": 69.33,
+        "final_train_loss": 0.7588
+      },
+      "29": {
+        "final": {
+          "primary_metric": 7.93,
+          "metric_name": "HumanEval",
+          "passed": 13,
+          "n": 164,
+          "ppl": 7.995
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 241946,
+        "wall_time_sec": 69.83,
+        "final_train_loss": 1.0453
+      },
+      "43": {
+        "final": {
+          "primary_metric": 7.32,
+          "metric_name": "HumanEval",
+          "passed": 12,
+          "n": 164,
+          "ppl": 7.909
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 241491,
+        "wall_time_sec": 70.21,
+        "final_train_loss": 0.8494
+      }
+    },
+    "sdv_sel": {
+      "17": {
+        "final": {
+          "primary_metric": 5.49,
+          "metric_name": "HumanEval",
+          "passed": 9,
+          "n": 164,
+          "ppl": 11.38
+        },
+        "checkpoints": [
+          {
+            "primary_metric": 6.1,
+            "metric_name": "HumanEval",
+            "passed": 10,
+            "n": 164,
+            "ppl": 10.156,
+            "step": 12,
+            "tokens": 69519
+          },
+          {
+            "primary_metric": 6.1,
+            "metric_name": "HumanEval",
+            "passed": 10,
+            "n": 164,
+            "ppl": 12.0,
+            "step": 24,
+            "tokens": 139929
+          },
+          {
+            "primary_metric": 6.1,
+            "metric_name": "HumanEval",
+            "passed": 10,
+            "n": 164,
+            "ppl": 11.349,
+            "step": 35,
+            "tokens": 207934
+          }
+        ],
+        "total_steps": 47,
+        "total_tokens": 280325,
+        "wall_time_sec": 200.65,
+        "final_train_loss": 0.4771
+      },
+      "29": {
+        "final": {
+          "primary_metric": 7.93,
+          "metric_name": "HumanEval",
+          "passed": 13,
+          "n": 164,
+          "ppl": 11.374
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 282504,
+        "wall_time_sec": 126.75,
+        "final_train_loss": 0.5613
+      },
+      "43": {
+        "final": {
+          "primary_metric": 4.27,
+          "metric_name": "HumanEval",
+          "passed": 7,
+          "n": 164,
+          "ppl": 11.517
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 279631,
+        "wall_time_sec": 127.48,
+        "final_train_loss": 0.5862
+      }
+    },
+    "sdv_full": {
+      "17": {
+        "final": {
+          "primary_metric": 4.88,
+          "metric_name": "HumanEval",
+          "passed": 8,
+          "n": 164,
+          "ppl": 11.517
+        },
+        "checkpoints": [
+          {
+            "primary_metric": 3.05,
+            "metric_name": "HumanEval",
+            "passed": 5,
+            "n": 164,
+            "ppl": 9.773,
+            "step": 12,
+            "tokens": 79215
+          },
+          {
+            "primary_metric": 6.1,
+            "metric_name": "HumanEval",
+            "passed": 10,
+            "n": 164,
+            "ppl": 11.134,
+            "step": 24,
+            "tokens": 158804
+          },
+          {
+            "primary_metric": 3.05,
+            "metric_name": "HumanEval",
+            "passed": 5,
+            "n": 164,
+            "ppl": 11.047,
+            "step": 35,
+            "tokens": 232537
+          }
+        ],
+        "total_steps": 47,
+        "total_tokens": 310021,
+        "wall_time_sec": 138.58,
+        "final_train_loss": 0.4848
+      },
+      "29": {
+        "final": {
+          "primary_metric": 6.1,
+          "metric_name": "HumanEval",
+          "passed": 10,
+          "n": 164,
+          "ppl": 11.419
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 310315,
+        "wall_time_sec": 69.19,
+        "final_train_loss": 0.4197
+      },
+      "43": {
+        "final": {
+          "primary_metric": 1.83,
+          "metric_name": "HumanEval",
+          "passed": 3,
+          "n": 164,
+          "ppl": 11.571
+        },
+        "checkpoints": [],
+        "total_steps": 47,
+        "total_tokens": 309983,
+        "wall_time_sec": 69.67,
+        "final_train_loss": 0.4409
+      }
+    },
+    "full_corpus": {
+      "17": {
+        "final": {
+          "primary_metric": 3.66,
+          "metric_name": "HumanEval",
+          "passed": 6,
+          "n": 164,
+          "ppl": 5.352
+        },
+        "checkpoints": [],
+        "total_steps": 313,
+        "total_tokens": 1916381,
+        "wall_time_sec": 453.58,
+        "final_train_loss": 1.476
+      }
+    }
+  },
+  "base": {
+    "primary_metric": 5.49,
+    "metric_name": "HumanEval",
+    "passed": 9,
+    "n": 164,
+    "ppl": 8.002
+  },
+  "scan_time_sec": 328.1,
+  "sdv_initial_coverage_curve": [
+    0.8822,
+    0.9346,
+    0.9545,
+    0.9651,
+    0.9714,
+    0.9755,
+    0.9787,
+    0.981,
+    0.9829,
+    0.9843,
+    0.9856,
+    0.9867,
+    0.9875,
+    0.9883,
+    0.9889,
+    0.9895,
+    0.9901,
+    0.9906,
+    0.991,
+    0.9914,
+    0.9917,
+    0.9921,
+    0.9924,
+    0.9926,
+    0.9929,
+    0.9931,
+    0.9933,
+    0.9935,
+    0.9937,
+    0.9939,
+    0.9941,
+    0.9942,
+    0.9944,
+    0.9945,
+    0.9947,
+    0.9948,
+    0.9949,
+    0.995,
+    0.9951,
+    0.9952,
+    0.9953,
+    0.9954,
+    0.9955,
+    0.9956,
+    0.9957,
+    0.9958,
+    0.9959,
+    0.9959,
+    0.996,
+    0.9961,
+    0.9961,
+    0.9962,
+    0.9963,
+    0.9963,
+    0.9964,
+    0.9964,
+    0.9965,
+    0.9965,
+    0.9966,
+    0.9966,
+    0.9967,
+    0.9967,
+    0.9968,
+    0.9968,
+    0.9969,
+    0.9969,
+    0.997,
+    0.997,
+    0.997,
+    0.9971,
+    0.9971,
+    0.9971,
+    0.9972,
+    0.9972,
+    0.9972,
+    0.9973,
+    0.9973,
+    0.9973,
+    0.9974,
+    0.9974,
+    0.9974,
+    0.9974,
+    0.9975,
+    0.9975,
+    0.9975,
+    0.9975,
+    0.9976,
+    0.9976,
+    0.9976,
+    0.9976,
+    0.9977,
+    0.9977,
+    0.9977,
+    0.9977,
+    0.9977,
+    0.9978,
+    0.9978,
+    0.9978,
+    0.9978,
+    0.9978
+  ],
+  "summary": {
+    "random": {
+      "mean_acc": 3.46,
+      "std_acc": 1.27,
+      "mean_ppl": 7.66,
+      "std_ppl": 0.07,
+      "n_seeds": 3
+    },
+    "perplexity": {
+      "mean_acc": 5.9,
+      "std_acc": 1.76,
+      "mean_ppl": 9.15,
+      "std_ppl": 0.01,
+      "n_seeds": 3
+    },
+    "dsir": {
+      "mean_acc": 4.47,
+      "std_acc": 0.35,
+      "mean_ppl": 7.48,
+      "std_ppl": 0.04,
+      "n_seeds": 3
+    },
+    "doremi": {
+      "mean_acc": 4.68,
+      "std_acc": 0.93,
+      "mean_ppl": 7.67,
+      "std_ppl": 0.04,
+      "n_seeds": 3
+    },
+    "less": {
+      "mean_acc": 4.47,
+      "std_acc": 0.35,
+      "mean_ppl": 12.35,
+      "std_ppl": 0.04,
+      "n_seeds": 3
+    },
+    "ekfac_influence": {
+      "mean_acc": 6.1,
+      "std_acc": 1.06,
+      "mean_ppl": 12.84,
+      "std_ppl": 0.1,
+      "n_seeds": 3
+    },
+    "fac": {
+      "mean_acc": 7.12,
+      "std_acc": 0.93,
+      "mean_ppl": 7.98,
+      "std_ppl": 0.06,
+      "n_seeds": 3
+    },
+    "sdv_sel": {
+      "mean_acc": 5.9,
+      "std_acc": 1.86,
+      "mean_ppl": 11.42,
+      "std_ppl": 0.08,
+      "n_seeds": 3
+    },
+    "sdv_full": {
+      "mean_acc": 4.27,
+      "std_acc": 2.2,
+      "mean_ppl": 11.5,
+      "std_ppl": 0.08,
+      "n_seeds": 3
+    },
+    "full_corpus": {
+      "mean_acc": 3.66,
+      "std_acc": 0.0,
+      "mean_ppl": 5.35,
+      "std_ppl": 0.0,
+      "n_seeds": 1
+    }
+  }
+}

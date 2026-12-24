@@ -1,0 +1,16 @@
+[Unit]
+Description=Spectral Data Valuation (SDV) Scoring Service
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/SpectralDataValuation
+EnvironmentFile=-/opt/SpectralDataValuation/.env
+ExecStart=/opt/SpectralDataValuation/.venv/bin/sdv serve --host 127.0.0.1 --port 8000
+Restart=on-failure
+RestartSec=5
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

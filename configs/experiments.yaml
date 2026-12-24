@@ -1,0 +1,42 @@
+project: SpectralDataValuation
+base_models:
+  continual_pt: allenai/OLMo-2-0425-1B
+  continual_pt_revision: stage2-ingredient3-step12000-tokens26B
+  prospective_small: EleutherAI/pythia-70m
+  prospective_mid: EleutherAI/pythia-160m
+  transfer_proxy: EleutherAI/pythia-14m
+
+probe:
+  rank_per_layer: 64
+  factor_rank: 80
+  nystrom_dim: 128
+  ema_beta: 0.95
+  stiff_alpha: 0.25
+  stiff_elbow_energy: 0.945
+  normalize_projections: true
+  use_signed_alignment: true
+  refresh_core_keep_ratio: 0.75
+
+training:
+  optimizer: AdamW
+  betas: [0.9, 0.95]
+  weight_decay: 0.1
+  learning_rate: 1.5e-5
+  code_learning_rate: 2.0e-5
+  lr_schedule: cosine
+  warmup_ratio: 0.05
+  effective_batch_size: 32
+  max_seq_len: 512
+  epochs: 2
+  code_epochs: 3
+  seeds: [17, 29, 43]
+
+synthesis_and_judge:
+  provider: deepseek
+  base_url: https://api.deepseek.com
+  model: deepseek-flash
+  temperature: 0.9
+  top_p: 0.95
+  judge_temperature: 0.0
+  position_debiasing: true
+  tie_credit: 0.5

@@ -1,0 +1,29 @@
+name: SDV Continuous Integration
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e ".[dev]"
+      - name: Syntax verification
+        run: |
+          python -m py_compile src/sdv/*.py baselines/*.py scripts/*.py tests/*.py
+          bash -n scripts/deploy_linux.sh scripts/run_full_suite.sh
+      - name: Unit tests
+        run: pytest -q tests/
+      - name: CLI health check
+        run: sdv check --skip-api
